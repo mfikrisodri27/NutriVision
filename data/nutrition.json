@@ -1,0 +1,37 @@
+{
+  "nasi_goreng": {
+    "serving": "1 porsi standar (perkiraan 250 g)",
+    "calories": 350,
+    "protein_g": 12,
+    "carbs_g": 45,
+    "fat_g": 14
+  },
+  "mie_goreng": {
+    "serving": "1 porsi standar (perkiraan 250 g)",
+    "calories": 380,
+    "protein_g": 10,
+    "carbs_g": 55,
+    "fat_g": 14
+  },
+  "nasi_putih": {
+    "serving": "1 porsi standar (perkiraan 150 g)",
+    "calories": 200,
+    "protein_g": 4,
+    "carbs_g": 45,
+    "fat_g": 0.4
+  },
+  "ayam_goreng": {
+    "serving": "1 potong sedang (perkiraan 100 g)",
+    "calories": 260,
+    "protein_g": 25,
+    "carbs_g": 8,
+    "fat_g": 14
+  },
+  "telur_dadar": {
+    "serving": "1 porsi (perkiraan 1 butir telur)",
+    "calories": 150,
+    "protein_g": 10,
+    "carbs_g": 1,
+    "fat_g": 12
+  }
+}

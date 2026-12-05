@@ -1,0 +1,7 @@
+path: D:/proyek_deteksi_gizi_makanan/filtered_dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names: ['ayam_goreng', 'mie_goreng', 'nasi_goreng', 'nasi_putih', 'telur_dadar', 'telur_ceplok']

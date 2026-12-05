@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 68
+names: ['- Auto-orientation of pixel data -with EXIF-orientation stripping-', '- Random Gaussian blur of between 0 and 2-5 pixels', '- Random rotation of between -15 and -15 degrees', '25', '27', '28', '29', '31', '32', '33', '35', '36', '37', '38', '42', '43', '44', 'The following augmentation was applied to create 3 versions of each source image-', 'air putih', 'ayam asam manis', 'ayam bakar', 'ayam goreng', 'ayam suwir', 'bakso', 'bihun', 'capcay', 'donat', 'ikan bakar', 'ikan goreng', 'kacang panjang', 'kari kentang', 'kentang goreng', 'kering tempe', 'kerupuk', 'kol', 'kopi', 'lalapan', 'lontong', 'martabak manis', 'mie goreng', 'nasi goreng', 'nasi kuning', 'nasi putih', 'nugget goreng', 'perkedel', 'pisang', 'rendang', 'roti tawar', 'sambal', 'sambal kacang', 'sambal kentang', 'sate', 'sayur buncis', 'selada', 'serundeng', 'sosis', 'tahu goreng', 'tauge', 'teh', 'telur balado', 'telur ceplok', 'telur dadar', 'telur rebus', 'tempe goreng', 'timun', 'tomat', 'tumis kangkung', 'wortel']
+
+roboflow:
+  workspace: syahrialjsinaga
+  project: indonesian-combination-food-yesto
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/syahrialjsinaga/indonesian-combination-food-yesto/dataset/1
