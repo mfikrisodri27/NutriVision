@@ -76,13 +76,15 @@ Buat folder untuk setiap kelas makanan di dalam direktori `dataset`.
 Contoh struktur folder:
 
 ```text
+
 dataset/
 │
 ├── nasi_goreng/
 ├── mie_goreng/
 ├── nasi_putih/
 ├── ayam_goreng/
-└── telur_dadar/
+├── telur_dadar/
+└── telur_ceplok/
 ```
 
 Masukkan foto makanan yang sesuai ke dalam masing-masing folder.
